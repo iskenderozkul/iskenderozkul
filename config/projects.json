@@ -33,8 +33,10 @@
     "robosimu": {
       "title": "RoboSimu",
       "summary": "Ayrıcalıklı bilgi (oracle) kullanmadan görsel uzanma simülasyonu. Tarayıcıda doğrudan çalışan etkileşimli 3B robotik çalışma ortamı.",
-      "demoUrl": "https://iskenderozkul.github.io/robosimu/",
+      "demoUrl": "https://iskenderozkul.github.io/robosimu/figures/human_arm_workbench.html",
       "demoLabel": "3B Simülasyonu Aç",
+      "secondaryUrl": "https://iskenderozkul.github.io/robosimu/",
+      "secondaryLabel": "Tüm Demolar",
       "kind": "simulation",
       "captureUrl": "https://iskenderozkul.github.io/robosimu/figures/human_arm_workbench.html",
       "fallbackImageUrl": "https://raw.githubusercontent.com/iskenderozkul/robosimu/main/figures/workbench_screenshot.png",

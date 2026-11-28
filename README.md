@@ -24,14 +24,14 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://iskenderozkul.github.io/robosimu/">
+      <a href="https://iskenderozkul.github.io/robosimu/figures/human_arm_workbench.html">
         <img src="./assets/previews/robosimu.png" alt="RoboSimu" width="100%" />
       </a>
       <br />
       <h3><a href="https://github.com/iskenderozkul/robosimu">RoboSimu</a></h3>
       <p>Ayrıcalıklı bilgi (oracle) kullanmadan görsel uzanma simülasyonu. Tarayıcıda doğrudan çalışan etkileşimli 3B robotik çalışma ortamı.</p>
       <p><code>3B</code> · <code>Robotik</code> · <code>Görsel Uzanma</code></p>
-      <p><a href="https://iskenderozkul.github.io/robosimu/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://github.com/iskenderozkul/robosimu"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
+      <p><a href="https://iskenderozkul.github.io/robosimu/figures/human_arm_workbench.html"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://iskenderozkul.github.io/robosimu/"><img src="https://img.shields.io/badge/%F0%9F%93%96%20T%C3%BCm%20Demolar-334155?style=flat-square" alt="Tüm Demolar" /></a> <a href="https://github.com/iskenderozkul/robosimu"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://iskenderozkul.github.io/ReductoCAD/">
@@ -109,7 +109,7 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
 
 | Proje | Açıklama | Hızlı Demo / İndir | Kaynak | Dil |
 | :--- | :--- | :--- | :--- | :--- |
-| **RoboSimu** | Ayrıcalıklı bilgi (oracle) kullanmadan görsel uzanma simülasyonu. Tarayıcıda doğrudan çalışan etkileşimli 3B robotik çalışma ortamı. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/robosimu/) | [robosimu](https://github.com/iskenderozkul/robosimu) | `HTML` |
+| **RoboSimu** | Ayrıcalıklı bilgi (oracle) kullanmadan görsel uzanma simülasyonu. Tarayıcıda doğrudan çalışan etkileşimli 3B robotik çalışma ortamı. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/robosimu/figures/human_arm_workbench.html) · [Tüm Demolar](https://iskenderozkul.github.io/robosimu/) | [robosimu](https://github.com/iskenderozkul/robosimu) | `HTML` |
 | **ReductoCAD** | Sikloidal, Planet ve Gerinim Dalgalı Dişli (Strain Wave) redüktörler için 2B/3B animasyonlu parametrik mühendislik ve CAD platformu. | [Canlı CAD Simülasyonu](https://iskenderozkul.github.io/ReductoCAD/) | [ReductoCAD](https://github.com/iskenderozkul/ReductoCAD) | `C#` |
 | **Özkul Karar Sayısı** | Çok parametreli şartname uyumluluğunu özetleyen Özkul Karar Sayısı (A) için etkileşimli referans hesaplayıcı ve görselleştirme aracı. | [Canlı Hesaplayıcı](https://iskenderozkul.github.io/OzkulDecisionNumber/) | [OzkulDecisionNumber](https://github.com/iskenderozkul/OzkulDecisionNumber) | `HTML` |
 | **3Drecon** | Android için ARCore derinlik ve Tango tabanlı gerçek zamanlı monoküler 3B tarayıcı ve yoğun yüzey rekonstrüksiyon uygulaması. | [Son APK İndir](https://github.com/iskenderozkul/3Drecon/raw/main/dist/3Drecon-latest.apk) | [3Drecon](https://github.com/iskenderozkul/3Drecon) | `C++` |
