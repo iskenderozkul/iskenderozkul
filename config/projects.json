@@ -6,13 +6,13 @@
     "iskenderozkul"
   ],
   "order": [
-    "insansirobotsimulator",
     "robosimu",
     "ReductoCAD",
-    "HEA-calculation",
     "OzkulDecisionNumber",
     "3Drecon",
-    "neurovision"
+    "neurovision",
+    "HEA-calculation",
+    "insansirobotsimulator"
   ],
   "projects": {
     "insansirobotsimulator": {
@@ -36,8 +36,7 @@
       "demoUrl": "https://iskenderozkul.github.io/robosimu/",
       "demoLabel": "3B Simülasyonu Aç",
       "kind": "simulation",
-      "captureUrl": "https://iskenderozkul.github.io/robosimu/",
-      "useFallbackImage": true,
+      "captureUrl": "https://iskenderozkul.github.io/robosimu/figures/human_arm_workbench.html",
       "fallbackImageUrl": "https://raw.githubusercontent.com/iskenderozkul/robosimu/main/figures/workbench_screenshot.png",
       "tags": ["3B", "Robotik", "Görsel Uzanma"]
     },

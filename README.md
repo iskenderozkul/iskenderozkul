@@ -24,16 +24,6 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://iskenderozkul.github.io/insansirobotsimulator/">
-        <img src="./assets/previews/insansirobotsimulator.png" alt="İnsansı Robot Simülatörü" width="100%" />
-      </a>
-      <br />
-      <h3><a href="https://github.com/iskenderozkul/insansirobotsimulator">İnsansı Robot Simülatörü</a></h3>
-      <p>İnsan anatomisi tarzında prosedürel 3B insansı robot gezgini. Bileşenlere tıklayarak teknik detaylarını ve görevlerini inceleyin.</p>
-      <p><code>Three.js</code> · <code>3B</code> · <code>Robotik</code></p>
-      <p><a href="https://iskenderozkul.github.io/insansirobotsimulator/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://github.com/iskenderozkul/insansirobotsimulator"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://iskenderozkul.github.io/robosimu/">
         <img src="./assets/previews/robosimu.png" alt="RoboSimu" width="100%" />
       </a>
@@ -43,8 +33,6 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
       <p><code>3B</code> · <code>Robotik</code> · <code>Görsel Uzanma</code></p>
       <p><a href="https://iskenderozkul.github.io/robosimu/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://github.com/iskenderozkul/robosimu"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://iskenderozkul.github.io/ReductoCAD/">
         <img src="./assets/previews/ReductoCAD.png" alt="ReductoCAD" width="100%" />
@@ -54,16 +42,6 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
       <p>Sikloidal, Planet ve Gerinim Dalgalı Dişli (Strain Wave) redüktörler için 2B/3B animasyonlu parametrik mühendislik ve CAD platformu.</p>
       <p><code>CAD</code> · <code>Redüktör</code> · <code>C# / Web</code></p>
       <p><a href="https://iskenderozkul.github.io/ReductoCAD/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Canl%C4%B1%20CAD%20Sim%C3%BClasyonu-0ea5e9?style=flat-square" alt="Canlı CAD Simülasyonu" /></a> <a href="https://github.com/iskenderozkul/ReductoCAD"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://iskenderozkul.github.io/HEA-calculation/">
-        <img src="./assets/previews/HEA-calculation.png" alt="HEA Hesaplama" width="100%" />
-      </a>
-      <br />
-      <h3><a href="https://github.com/iskenderozkul/HEA-calculation">HEA Hesaplama</a></h3>
-      <p>Yüksek entropi alaşımları (HEA) için tarayıcıda çalışan Ω, δ, ΔHmix, ΔSmix, VEC, Δχ ve yoğunluk faz analizi aracı.</p>
-      <p><code>Malzeme Bilimi</code> · <code>Termodinamik</code> · <code>Web App</code></p>
-      <p><a href="https://iskenderozkul.github.io/HEA-calculation/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Web%20Uygulamas%C4%B1n%C4%B1%20A%C3%A7-10b981?style=flat-square" alt="Web Uygulamasını Aç" /></a> <a href="https://github.com/iskenderozkul/HEA-calculation"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
     </td>
   </tr>
   <tr>
@@ -99,6 +77,28 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
       <p><code>Android</code> · <code>C++</code> · <code>Derinlik Görüşü</code></p>
       <p><a href="https://github.com/iskenderozkul/neurovision/raw/main/dist/NeuroVision-latest.apk"><img src="https://img.shields.io/badge/%F0%9F%93%B1%20Son%20APK%20%C4%B0ndir-8b5cf6?style=flat-square" alt="Son APK İndir" /></a> <a href="https://iskenderozkul.github.io/neurovision/"><img src="https://img.shields.io/badge/%F0%9F%93%96%20Dok%C3%BCmantasyon-334155?style=flat-square" alt="Dokümantasyon" /></a> <a href="https://github.com/iskenderozkul/neurovision"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://iskenderozkul.github.io/HEA-calculation/">
+        <img src="./assets/previews/HEA-calculation.png" alt="HEA Hesaplama" width="100%" />
+      </a>
+      <br />
+      <h3><a href="https://github.com/iskenderozkul/HEA-calculation">HEA Hesaplama</a></h3>
+      <p>Yüksek entropi alaşımları (HEA) için tarayıcıda çalışan Ω, δ, ΔHmix, ΔSmix, VEC, Δχ ve yoğunluk faz analizi aracı.</p>
+      <p><code>Malzeme Bilimi</code> · <code>Termodinamik</code> · <code>Web App</code></p>
+      <p><a href="https://iskenderozkul.github.io/HEA-calculation/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Web%20Uygulamas%C4%B1n%C4%B1%20A%C3%A7-10b981?style=flat-square" alt="Web Uygulamasını Aç" /></a> <a href="https://github.com/iskenderozkul/HEA-calculation"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://iskenderozkul.github.io/insansirobotsimulator/">
+        <img src="./assets/previews/insansirobotsimulator.png" alt="İnsansı Robot Simülatörü" width="100%" />
+      </a>
+      <br />
+      <h3><a href="https://github.com/iskenderozkul/insansirobotsimulator">İnsansı Robot Simülatörü</a></h3>
+      <p>İnsan anatomisi tarzında prosedürel 3B insansı robot gezgini. Bileşenlere tıklayarak teknik detaylarını ve görevlerini inceleyin.</p>
+      <p><code>Three.js</code> · <code>3B</code> · <code>Robotik</code></p>
+      <p><a href="https://iskenderozkul.github.io/insansirobotsimulator/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://github.com/iskenderozkul/insansirobotsimulator"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
+    </td>
     <td width="50%"></td>
   </tr>
 </table>
@@ -109,13 +109,13 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
 
 | Proje | Açıklama | Hızlı Demo / İndir | Kaynak | Dil |
 | :--- | :--- | :--- | :--- | :--- |
-| **İnsansı Robot Simülatörü** | İnsan anatomisi tarzında prosedürel 3B insansı robot gezgini. Bileşenlere tıklayarak teknik detaylarını ve görevlerini inceleyin. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/insansirobotsimulator/) | [insansirobotsimulator](https://github.com/iskenderozkul/insansirobotsimulator) | `JavaScript` |
 | **RoboSimu** | Ayrıcalıklı bilgi (oracle) kullanmadan görsel uzanma simülasyonu. Tarayıcıda doğrudan çalışan etkileşimli 3B robotik çalışma ortamı. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/robosimu/) | [robosimu](https://github.com/iskenderozkul/robosimu) | `HTML` |
 | **ReductoCAD** | Sikloidal, Planet ve Gerinim Dalgalı Dişli (Strain Wave) redüktörler için 2B/3B animasyonlu parametrik mühendislik ve CAD platformu. | [Canlı CAD Simülasyonu](https://iskenderozkul.github.io/ReductoCAD/) | [ReductoCAD](https://github.com/iskenderozkul/ReductoCAD) | `C#` |
-| **HEA Hesaplama** | Yüksek entropi alaşımları (HEA) için tarayıcıda çalışan Ω, δ, ΔHmix, ΔSmix, VEC, Δχ ve yoğunluk faz analizi aracı. | [Web Uygulamasını Aç](https://iskenderozkul.github.io/HEA-calculation/) | [HEA-calculation](https://github.com/iskenderozkul/HEA-calculation) | `HTML` |
 | **Özkul Karar Sayısı** | Çok parametreli şartname uyumluluğunu özetleyen Özkul Karar Sayısı (A) için etkileşimli referans hesaplayıcı ve görselleştirme aracı. | [Canlı Hesaplayıcı](https://iskenderozkul.github.io/OzkulDecisionNumber/) | [OzkulDecisionNumber](https://github.com/iskenderozkul/OzkulDecisionNumber) | `HTML` |
 | **3Drecon** | Android için ARCore derinlik ve Tango tabanlı gerçek zamanlı monoküler 3B tarayıcı ve yoğun yüzey rekonstrüksiyon uygulaması. | [Son APK İndir](https://github.com/iskenderozkul/3Drecon/raw/main/dist/3Drecon-latest.apk) | [3Drecon](https://github.com/iskenderozkul/3Drecon) | `C++` |
 | **NeuroVision** | Konvansiyonel tek kameraya anlık 3B derinlik algısı kazandıran mobil bilgisayarlı görü yaklaşımı ve Android geliştirme derlemesi. | [Son APK İndir](https://github.com/iskenderozkul/neurovision/raw/main/dist/NeuroVision-latest.apk) · [Dokümantasyon](https://iskenderozkul.github.io/neurovision/) | [neurovision](https://github.com/iskenderozkul/neurovision) | `C++` |
+| **HEA Hesaplama** | Yüksek entropi alaşımları (HEA) için tarayıcıda çalışan Ω, δ, ΔHmix, ΔSmix, VEC, Δχ ve yoğunluk faz analizi aracı. | [Web Uygulamasını Aç](https://iskenderozkul.github.io/HEA-calculation/) | [HEA-calculation](https://github.com/iskenderozkul/HEA-calculation) | `HTML` |
+| **İnsansı Robot Simülatörü** | İnsan anatomisi tarzında prosedürel 3B insansı robot gezgini. Bileşenlere tıklayarak teknik detaylarını ve görevlerini inceleyin. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/insansirobotsimulator/) | [insansirobotsimulator](https://github.com/iskenderozkul/insansirobotsimulator) | `JavaScript` |
 
 ---
 
