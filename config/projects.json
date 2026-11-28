@@ -1,0 +1,104 @@
+{
+  "username": "iskenderozkul",
+  "displayName": "İskender Özkul",
+  "tagline": "Robotik Simülasyonlar · 3B Bilgisayarlı Görü · Parametrik CAD · Mühendislik Hesaplama Araçları",
+  "exclude": [
+    "iskenderozkul"
+  ],
+  "order": [
+    "insansirobotsimulator",
+    "robosimu",
+    "ReductoCAD",
+    "HEA-calculation",
+    "OzkulDecisionNumber",
+    "3Drecon",
+    "neurovision"
+  ],
+  "projects": {
+    "insansirobotsimulator": {
+      "title": "İnsansı Robot Simülatörü",
+      "summary": "İnsan anatomisi tarzında prosedürel 3B insansı robot gezgini. Bileşenlere tıklayarak teknik detaylarını ve görevlerini inceleyin.",
+      "demoUrl": "https://iskenderozkul.github.io/insansirobotsimulator/",
+      "demoLabel": "3B Simülasyonu Aç",
+      "kind": "simulation",
+      "captureUrl": null,
+      "tags": ["Three.js", "3B", "Robotik"],
+      "cardTheme": {
+        "accent": "#22d3ee",
+        "accent2": "#10b981",
+        "icon": "humanoid",
+        "subtitle": "İnsan Anatomisi Tarzı Prosedürel 3B İnsansı Robot Gezgini"
+      }
+    },
+    "robosimu": {
+      "title": "RoboSimu",
+      "summary": "Ayrıcalıklı bilgi (oracle) kullanmadan görsel uzanma simülasyonu. Tarayıcıda doğrudan çalışan etkileşimli 3B robotik çalışma ortamı.",
+      "demoUrl": "https://iskenderozkul.github.io/robosimu/",
+      "demoLabel": "3B Simülasyonu Aç",
+      "kind": "simulation",
+      "captureUrl": "https://iskenderozkul.github.io/robosimu/",
+      "useFallbackImage": true,
+      "fallbackImageUrl": "https://raw.githubusercontent.com/iskenderozkul/robosimu/main/figures/workbench_screenshot.png",
+      "tags": ["3B", "Robotik", "Görsel Uzanma"]
+    },
+    "ReductoCAD": {
+      "title": "ReductoCAD",
+      "summary": "Sikloidal, Planet ve Gerinim Dalgalı Dişli (Strain Wave) redüktörler için 2B/3B animasyonlu parametrik mühendislik ve CAD platformu.",
+      "demoUrl": "https://iskenderozkul.github.io/ReductoCAD/",
+      "demoLabel": "Canlı CAD Simülasyonu",
+      "kind": "simulation",
+      "captureUrl": "https://iskenderozkul.github.io/ReductoCAD/",
+      "tags": ["CAD", "Redüktör", "C# / Web"]
+    },
+    "HEA-calculation": {
+      "title": "HEA Hesaplama",
+      "summary": "Yüksek entropi alaşımları (HEA) için tarayıcıda çalışan Ω, δ, ΔHmix, ΔSmix, VEC, Δχ ve yoğunluk faz analizi aracı.",
+      "demoUrl": "https://iskenderozkul.github.io/HEA-calculation/",
+      "demoLabel": "Web Uygulamasını Aç",
+      "kind": "demo",
+      "captureUrl": "https://iskenderozkul.github.io/HEA-calculation/",
+      "tags": ["Malzeme Bilimi", "Termodinamik", "Web App"]
+    },
+    "OzkulDecisionNumber": {
+      "title": "Özkul Karar Sayısı",
+      "summary": "Çok parametreli şartname uyumluluğunu özetleyen Özkul Karar Sayısı (A) için etkileşimli referans hesaplayıcı ve görselleştirme aracı.",
+      "demoUrl": "https://iskenderozkul.github.io/OzkulDecisionNumber/",
+      "demoLabel": "Canlı Hesaplayıcı",
+      "kind": "demo",
+      "captureUrl": "https://iskenderozkul.github.io/OzkulDecisionNumber/",
+      "tags": ["Karar Analizi", "Mühendislik", "Web App"]
+    },
+    "3Drecon": {
+      "title": "3Drecon",
+      "summary": "Android için ARCore derinlik ve Tango tabanlı gerçek zamanlı monoküler 3B tarayıcı ve yoğun yüzey rekonstrüksiyon uygulaması.",
+      "demoUrl": "https://github.com/iskenderozkul/3Drecon/raw/main/dist/3Drecon-latest.apk",
+      "demoLabel": "Son APK İndir",
+      "kind": "apk",
+      "captureUrl": null,
+      "tags": ["Android", "C++", "ARCore"],
+      "cardTheme": {
+        "accent": "#38bdf8",
+        "accent2": "#6366f1",
+        "icon": "scan3d",
+        "subtitle": "Android Gerçek Zamanlı 3B Tarayıcı · ARCore & Tango"
+      }
+    },
+    "neurovision": {
+      "title": "NeuroVision",
+      "summary": "Konvansiyonel tek kameraya anlık 3B derinlik algısı kazandıran mobil bilgisayarlı görü yaklaşımı ve Android geliştirme derlemesi.",
+      "demoUrl": "https://github.com/iskenderozkul/neurovision/raw/main/dist/NeuroVision-latest.apk",
+      "demoLabel": "Son APK İndir",
+      "secondaryUrl": "https://iskenderozkul.github.io/neurovision/",
+      "secondaryLabel": "Dokümantasyon",
+      "kind": "apk",
+      "captureUrl": null,
+      "tags": ["Android", "C++", "Derinlik Görüşü"],
+      "cardTheme": {
+        "accent": "#a855f7",
+        "accent2": "#06b6d4",
+        "icon": "depthvision",
+        "subtitle": "Konvansiyonel Kameradan Anlık 3B Derinlik Görüşü"
+      }
+    }
+  }
+}
