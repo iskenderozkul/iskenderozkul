@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# İskender Özkul
+# Dr. İskender Özkul
 
 **Robotik Simülasyonlar · 3B Bilgisayarlı Görü · Parametrik CAD · Mühendislik Hesaplama Araçları**
 
