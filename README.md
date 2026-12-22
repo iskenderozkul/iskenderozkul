@@ -7,8 +7,8 @@
 **Robotik Simülasyonlar · 3B Bilgisayarlı Görü · Parametrik CAD · Mühendislik Hesaplama Araçları**
 
 <p>
-  <img src="https://img.shields.io/badge/Toplam%20Proje-7-0ea5e9?style=flat-square" alt="Toplam Proje" />
-  <img src="https://img.shields.io/badge/Canl%C4%B1%20Demo%20%26%20Sim%C3%BClasyon-5-10b981?style=flat-square" alt="Canlı Demo & Simülasyon" />
+  <img src="https://img.shields.io/badge/Toplam%20Proje-8-0ea5e9?style=flat-square" alt="Toplam Proje" />
+  <img src="https://img.shields.io/badge/Canl%C4%B1%20Demo%20%26%20Sim%C3%BClasyon-6-10b981?style=flat-square" alt="Canlı Demo & Simülasyon" />
   <a href="https://github.com/iskenderozkul?tab=repositories"><img src="https://img.shields.io/badge/GitHub-%40iskenderozkul-1e293b?style=flat-square" alt="GitHub Profili" /></a>
 </p>
 
@@ -99,7 +99,16 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
       <p><code>Three.js</code> · <code>3B</code> · <code>Robotik</code></p>
       <p><a href="https://iskenderozkul.github.io/insansirobotsimulator/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://github.com/iskenderozkul/insansirobotsimulator"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://iskenderozkul.github.io/TorBor/">
+        <img src="./assets/previews/TorBor.png" alt="TorBor" width="100%" />
+      </a>
+      <br />
+      <h3><a href="https://github.com/iskenderozkul/TorBor">TorBor</a></h3>
+      <p>GitHub açık kaynak projesi.</p>
+      <p><code>HTML</code></p>
+      <p><a href="https://iskenderozkul.github.io/TorBor/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%203B%20Sim%C3%BClasyonu%20A%C3%A7-0ea5e9?style=flat-square" alt="3B Simülasyonu Aç" /></a> <a href="https://github.com/iskenderozkul/TorBor"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repo-1e293b?style=flat-square" alt="Repo" /></a></p>
+    </td>
   </tr>
 </table>
 
@@ -116,9 +125,10 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
 | **NeuroVision** | Konvansiyonel tek kameraya anlık 3B derinlik algısı kazandıran mobil bilgisayarlı görü yaklaşımı ve Android geliştirme derlemesi. | [Son APK İndir](https://github.com/iskenderozkul/neurovision/raw/main/dist/NeuroVision-latest.apk) · [Dokümantasyon](https://iskenderozkul.github.io/neurovision/) | [neurovision](https://github.com/iskenderozkul/neurovision) | `C++` |
 | **HEA Hesaplama** | Yüksek entropi alaşımları (HEA) için tarayıcıda çalışan Ω, δ, ΔHmix, ΔSmix, VEC, Δχ ve yoğunluk faz analizi aracı. | [Web Uygulamasını Aç](https://iskenderozkul.github.io/HEA-calculation/) | [HEA-calculation](https://github.com/iskenderozkul/HEA-calculation) | `HTML` |
 | **İnsansı Robot Simülatörü** | İnsan anatomisi tarzında prosedürel 3B insansı robot gezgini. Bileşenlere tıklayarak teknik detaylarını ve görevlerini inceleyin. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/insansirobotsimulator/) | [insansirobotsimulator](https://github.com/iskenderozkul/insansirobotsimulator) | `JavaScript` |
+| **TorBor** | GitHub açık kaynak projesi. | [3B Simülasyonu Aç](https://iskenderozkul.github.io/TorBor/) | [TorBor](https://github.com/iskenderozkul/TorBor) | `HTML` |
 
 ---
 
 <div align="center">
-  <sub>Son güncelleme: <code>2026-12-21</code> · Yeni public repolar GitHub Actions ile bu sayfaya otomatik olarak eklenir.</sub>
+  <sub>Son güncelleme: <code>2026-12-22</code> · Yeni public repolar GitHub Actions ile bu sayfaya otomatik olarak eklenir.</sub>
 </div>
