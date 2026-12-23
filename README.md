@@ -130,5 +130,5 @@ Mevcut ve gelecekte eklenecek **tüm projelerim**, önizleme görselleri ve doğ
 ---
 
 <div align="center">
-  <sub>Son güncelleme: <code>2026-12-22</code> · Yeni public repolar GitHub Actions ile bu sayfaya otomatik olarak eklenir.</sub>
+  <sub>Son güncelleme: <code>2026-12-23</code> · Yeni public repolar GitHub Actions ile bu sayfaya otomatik olarak eklenir.</sub>
 </div>
